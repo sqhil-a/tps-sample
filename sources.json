@@ -1,0 +1,534 @@
+{
+  "partners": {
+    "page": "https://thepinkstairs.wixsite.com/mysite",
+    "section": "PARTNERS & SPONSORS",
+    "logos": [
+      {
+        "wix_id": "img_comp-m2mqnyku",
+        "source": "https://static.wixstatic.com/media/c9f27b_252a555f178d4caaa4b7b2714276f8c8~mv2.png",
+        "original_alt": "",
+        "path": "work/assets/partners/partner-01.png",
+        "link": null,
+        "name": "The Salvation Army",
+        "alt": "The Salvation Army",
+        "width": 1200,
+        "height": 1416
+      },
+      {
+        "wix_id": "img_comp-m2mqnckw",
+        "source": "https://static.wixstatic.com/media/c9f27b_4375307aabe94831b05505889c492e7c~mv2.png",
+        "original_alt": "mpl_edited.png",
+        "path": "work/assets/partners/partner-02.png",
+        "link": null,
+        "name": "Markham Public Library",
+        "alt": "Markham Public Library",
+        "width": 600,
+        "height": 256
+      },
+      {
+        "wix_id": "img_comp-m87k3rc5",
+        "source": "https://static.wixstatic.com/media/c9f27b_06fbf4b795f44308b7fc7a3802f8dae4~mv2.png",
+        "original_alt": "Screenshot_2025-03-13_at_12.19.30_PM-removebg-preview.png",
+        "path": "work/assets/partners/partner-03.png",
+        "link": null,
+        "name": "Daan Go Cake Lab",
+        "alt": "Daan Go Cake Lab",
+        "width": 490,
+        "height": 509
+      },
+      {
+        "wix_id": "img_comp-m2mqmzo5",
+        "source": "https://static.wixstatic.com/media/c9f27b_751e512858cd437bb9f5220ed69a96c2~mv2.png",
+        "original_alt": "",
+        "path": "work/assets/partners/partner-04.png",
+        "link": null,
+        "name": "Street Haven",
+        "alt": "Street Haven — Caring for women",
+        "width": 189,
+        "height": 141
+      },
+      {
+        "wix_id": "img_comp-m2mqnm45",
+        "source": "https://static.wixstatic.com/media/c9f27b_b11ea3bb57a44a6b859dc10824ebb3e5~mv2.png",
+        "original_alt": "city of markha,_edited.png",
+        "path": "work/assets/partners/partner-05.png",
+        "link": null,
+        "name": "City of Markham",
+        "alt": "City of Markham",
+        "width": 1600,
+        "height": 495
+      },
+      {
+        "wix_id": "img_comp-m4tfog6r",
+        "source": "https://static.wixstatic.com/media/c9f27b_145656e27aec4be1afe058c5136f0199~mv2.png",
+        "original_alt": "image (46).png",
+        "path": "work/assets/partners/partner-06.png",
+        "link": null,
+        "name": "10X Hub",
+        "alt": "10X Hub",
+        "width": 1128,
+        "height": 1128
+      },
+      {
+        "wix_id": "img_comp-m4tfog6u",
+        "source": "https://static.wixstatic.com/media/c9f27b_b1fff8b9de5144dcbb2f52539c1bf7fa~mv2.png",
+        "original_alt": "Screen Shot 2024-10-25 at 1.50.12 PM.png",
+        "path": "work/assets/partners/partner-07.png",
+        "link": null,
+        "name": null,
+        "alt": "Partner logo with an egg and gear",
+        "width": 267,
+        "height": 223
+      },
+      {
+        "wix_id": "img_comp-m4tfog6w2",
+        "source": "https://static.wixstatic.com/media/c9f27b_414076cd0afd4236b53f4c760eaecd47~mv2.png",
+        "original_alt": "image.png",
+        "path": "work/assets/partners/partner-08.png",
+        "link": null,
+        "name": null,
+        "alt": "Partner logo with a white bird",
+        "width": 264,
+        "height": 269
+      },
+      {
+        "wix_id": "img_comp-m8w7nruy",
+        "source": "https://static.wixstatic.com/media/c9f27b_66bbda7b768a4cf8b9e347ed836e5efd~mv2.png",
+        "original_alt": "image.png",
+        "path": "work/assets/partners/partner-09.png",
+        "link": null,
+        "name": "Ignite Fair — Volunteer Toronto",
+        "alt": "Ignite Fair powered by Volunteer Toronto",
+        "width": 1500,
+        "height": 450
+      },
+      {
+        "wix_id": "img_comp-m4tfog701",
+        "source": "https://static.wixstatic.com/media/c9f27b_83c833498dd44e328c4f928e203cdc2a~mv2.png",
+        "original_alt": "image.png",
+        "path": "work/assets/partners/partner-10.png",
+        "link": null,
+        "name": "Innovation World",
+        "alt": "Innovation World",
+        "width": 330,
+        "height": 173
+      },
+      {
+        "wix_id": "img_comp-m6wyl541",
+        "source": "https://static.wixstatic.com/media/c9f27b_64779c1716554c048500bc9f137ff74b~mv2.png",
+        "original_alt": "images-removebg-preview.png",
+        "path": "work/assets/partners/partner-11.png",
+        "link": null,
+        "name": "360°kids",
+        "alt": "360°kids",
+        "width": 225,
+        "height": 225
+      },
+      {
+        "wix_id": "img_comp-m6wymjbp",
+        "source": "https://static.wixstatic.com/media/c9f27b_9976295f30f6415094de6a0070b277a9~mv2.png",
+        "original_alt": "screen-shot-2022-11-23-at-2.29.57-pm-removebg-preview.png",
+        "path": "work/assets/partners/partner-12.png",
+        "link": null,
+        "name": "Women in Engineering — University of Waterloo",
+        "alt": "Women in Engineering at the University of Waterloo",
+        "width": 609,
+        "height": 410
+      },
+      {
+        "wix_id": "img_comp-m6wyoupy",
+        "source": "https://static.wixstatic.com/media/c9f27b_38c32ce671434e148d28abc1242bee3e~mv2.png",
+        "original_alt": "university-waterloo-logo-removebg-preview.png",
+        "path": "work/assets/partners/partner-13.png",
+        "link": null,
+        "name": "University of Waterloo",
+        "alt": "University of Waterloo",
+        "width": 266,
+        "height": 189
+      },
+      {
+        "wix_id": "img_comp-m6wynqwa",
+        "source": "https://static.wixstatic.com/media/c9f27b_15a8a470ee36414aa1084d210ebe0d87~mv2.png",
+        "original_alt": "image.png",
+        "path": "work/assets/partners/partner-14.png",
+        "link": null,
+        "name": "Microsoft",
+        "alt": "Microsoft",
+        "width": 1200,
+        "height": 600
+      },
+      {
+        "wix_id": "img_comp-m98ztu99",
+        "source": "https://static.wixstatic.com/media/c9f27b_811e38ee2ed34ccc8e8548e341fecf39~mv2.jpg",
+        "original_alt": "Untitled design.png.jpg",
+        "path": "work/assets/partners/partner-15.jpg",
+        "link": null,
+        "name": "Twilight",
+        "alt": "Twilight",
+        "width": 523,
+        "height": 527
+      },
+      {
+        "wix_id": "img_comp-m6wyqyyu",
+        "source": "https://static.wixstatic.com/media/c9f27b_eadb1106942d473e9aa98f955cc88612~mv2.png",
+        "original_alt": "Screen_Shot_2025-02-08_at_8.46.17_PM-removebg-preview.png",
+        "path": "work/assets/partners/partner-16.png",
+        "link": null,
+        "name": null,
+        "alt": "Partner logo with two beige hearts",
+        "width": 528,
+        "height": 400
+      },
+      {
+        "wix_id": "img_comp-m6wyrk42",
+        "source": "https://static.wixstatic.com/media/c9f27b_66e421718cd54007a011aaa0175bf21c~mv2.png",
+        "original_alt": "Screen Shot 2025-02-08 at 8.46.50 PM.png",
+        "path": "work/assets/partners/partner-17.png",
+        "link": null,
+        "name": "rem and company",
+        "alt": "rem and company",
+        "width": 1640,
+        "height": 198
+      },
+      {
+        "wix_id": "img_comp-m8w7mt3w",
+        "source": "https://static.wixstatic.com/media/c9f27b_e09160cbc18449d299d646d231b3623e~mv2.png",
+        "original_alt": "image.png",
+        "path": "work/assets/partners/partner-18.png",
+        "link": null,
+        "name": "Vanderbilt University",
+        "alt": "Vanderbilt University",
+        "width": 2560,
+        "height": 556
+      }
+    ],
+    "notes": "All 18 logo assets are copied intact from the existing PARTNERS & SPONSORS homepage section in source DOM order. The original logo images have no anchor links, adjacent organization names, or captions. Names are based on legible logo artwork; three unnamed symbol-only marks retain descriptive alt text instead of guessed organizations. thepinkstairs.org could not be opened with the web tool, but the original Wix address was verified.",
+    "verified_page": "https://thepinkstairs.wixsite.com/mysite",
+    "verified_current_section_count": 18
+  },
+  "programs": {
+    "verified_at": "2026-10-25",
+    "notes": [
+      "Content summarized from the existing public Wix site. Use direct existing external actions; do not create fake signups or backend submissions.",
+      "Wix informational pages resolve. Google's forms returned 401 or cache-miss to the web crawler, so form availability still needs browser verification.",
+      "Internship detail pages contain past dates and the current library listing has no matching book-club events. Use neutral explore/contact labels rather than claim open registration."
+    ],
+    "contact": {
+      "email": "thepinkstairs@gmail.com",
+      "email_url": "mailto:thepinkstairs@gmail.com",
+      "instagram": "https://www.instagram.com/thepinkstairs.official/"
+    },
+    "pages": [
+      {
+        "id": "letters",
+        "suggested_path": "/programs/heart-to-heart/",
+        "title": "Heart-to-Heart Letters",
+        "subtitle": "A few words can make someone feel less alone.",
+        "intro": "Write an encouraging letter for a woman staying at Evangeline Residence, a Salvation Army women’s shelter. Each month, The Pink Stairs collects digital letters, prints them, and delivers them by hand.",
+        "sections": [
+          {
+            "title": "How it works",
+            "items": [
+              "Write a thoughtful, encouraging message.",
+              "Submit your letter through the existing program form.",
+              "The Pink Stairs prints and hand-delivers the collected letters each month."
+            ]
+          },
+          {
+            "title": "Volunteer recognition",
+            "paragraph": "The existing program page offers 0.5 volunteer hours per submitted letter and a Distinguished Service Award for writing 30 or more letters."
+          }
+        ],
+        "actions": [
+          {
+            "label": "Write a letter",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSceXfPg-13FCcKXAcbjIFOMI88ZnnqpnpZzgvKN2ZIBdDXGwQ/viewform?usp=sf_link",
+            "type": "external_form",
+            "verification": "Exact Get Started target on current program page; crawler returned 401."
+          },
+          {
+            "label": "Ask a question",
+            "url": "mailto:thepinkstairs@gmail.com?subject=Heart-to-Heart%20Letters",
+            "type": "email"
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/general-6"
+        ],
+        "editor_notes": [
+          "The general Programs page says 50+ letters for the award, but the dedicated Letters page says 30+ twice. Prefer dedicated page 30+ or omit threshold until owner confirms."
+        ]
+      },
+      {
+        "id": "magazine",
+        "suggested_path": "/programs/cherry-venus/",
+        "title": "Cherry Venus Magazine",
+        "subtitle": "Artistry meets advocacy.",
+        "intro": "A creative platform exploring feminism and gender equality through art, journalism, and storytelling. Cherry Venus welcomes contributions from people with different perspectives and experiences.",
+        "sections": [
+          {
+            "title": "Find your section",
+            "items": [
+              "Raise the FOC Up: art and writing centering femmes of color.",
+              "Blink & It’s Pink: feminism, gender equality, and Gen Z activism.",
+              "A+ Ally: perspectives on gender, masculinity, and allyship, including work involving female-led projects."
+            ]
+          },
+          {
+            "title": "What you can submit",
+            "items": [
+              "Articles and book reviews: up to 2,000 words.",
+              "Flash fiction: up to 1,000 words.",
+              "Poetry: up to three poems.",
+              "Short films: up to five minutes.",
+              "Visual art: at least 720p quality."
+            ]
+          },
+          {
+            "title": "Submission guidelines",
+            "paragraph": "Submit original work without AI-generated content or discriminatory material. Written submissions should use a document format, 12-point Times New Roman, and the spacing intended for print. The editorial team may adjust titles and indents."
+          }
+        ],
+        "actions": [
+          {
+            "label": "Read Issue 1",
+            "url": "https://cdnc.heyzine.com/files/uploaded/2c87dc111ba472ffec7d918843a04e806fbe516e.pdf",
+            "type": "external_pdf",
+            "verification": "Existing downloaded issue in work/assets/body/cherry-venus-issue-1.pdf; confirmed in previous design work."
+          },
+          {
+            "label": "Submit your work",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1PFgwgB4rA_UdWrg-iBsoCyu8Z_QMtIuhVjQ40GDOSUJ6jQ/viewform?usp=sf_link",
+            "type": "external_form",
+            "verification": "Exact Feature Your Content target on current magazine page; crawler returned 401."
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/copy-of-kids-for-kindness"
+        ],
+        "editor_notes": [
+          "Magazine page permits contributions from all individuals, not only women. Keep that inclusivity in detail copy."
+        ]
+      },
+      {
+        "id": "podcast",
+        "suggested_path": "/programs/women-on-the-rise/",
+        "title": "Women On The Rise",
+        "subtitle": "Conversations worth passing on.",
+        "intro": "Meet female entrepreneurs, advocates, and leaders through conversations about their journeys, the challenges they have faced, and the ideas shaping their work. Women On The Rise gives emerging leaders space to share their stories, too.",
+        "sections": [
+          {
+            "title": "Listen in",
+            "paragraph": "Hear candid perspectives on work, leadership, and creating change. Episodes connect lived experience with encouragement for the next generation."
+          },
+          {
+            "title": "Share your story",
+            "paragraph": "The existing podcast page invites speaker applications from women with experiences and ideas to share. You do not need a long list of qualifications to start a conversation."
+          }
+        ],
+        "actions": [
+          {
+            "label": "Listen on Spotify",
+            "url": "https://open.spotify.com/show/1AxAhzcakO7HZyqjNOxamk",
+            "type": "external_audio",
+            "verification": "Resolves as Women On The Rise on Spotify."
+          },
+          {
+            "label": "Become a guest",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSese1EFdbrmOi6cm8TjPYYFthtXBcBEzYFcaE33dAISWPrF5w/viewform?usp=sf_link",
+            "type": "external_form",
+            "verification": "Exact Become a Speaker Today target on current podcast page; crawler cache miss."
+          },
+          {
+            "label": "Watch: Code to Influence",
+            "url": "https://www.youtube.com/watch?v=G21H-4IrrWM",
+            "type": "external_video",
+            "verification": "Exact existing Listen Now link for the Audrey Chen episode; crawler cache miss."
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/copy-of-kids-for-kindness-1"
+        ]
+      },
+      {
+        "id": "bookclub",
+        "suggested_path": "/programs/book-club/",
+        "title": "Young Feminist’s Book Club",
+        "subtitle": "Big conversations begin with a book.",
+        "intro": "A book club for middle schoolers, hosted with Markham Public Library and guided by The Pink Stairs editorial team. Readers explore literature about women’s experiences and discuss empowerment, equality, and the world around them.",
+        "sections": [
+          {
+            "title": "What to expect",
+            "items": [
+              "Thoughtful discussions about impactful books.",
+              "Space to share your perspective and listen to others.",
+              "Practice in critical thinking and public speaking."
+            ]
+          },
+          {
+            "title": "Find the next session",
+            "paragraph": "Check Markham Public Library’s event listings for upcoming sessions, or contact The Pink Stairs for program updates."
+          }
+        ],
+        "actions": [
+          {
+            "label": "Check library events",
+            "url": "https://markham.bibliocommons.com/v2/events?q=pink",
+            "type": "external_events",
+            "verification": "Exact existing Learn More target; currently displays No results found. This is a working listing, not open registration."
+          },
+          {
+            "label": "Ask about the club",
+            "url": "mailto:thepinkstairs@gmail.com?subject=Young%20Feminist%27s%20Book%20Club",
+            "type": "email"
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/copy-of-internships",
+          "https://thepinkstairs.wixsite.com/mysite/get-involved"
+        ],
+        "editor_notes": [
+          "The original site describes weekly meetings, but do not present a current schedule or confirmed date because the library has no matching events right now."
+        ]
+      },
+      {
+        "id": "internships",
+        "suggested_path": "/get-involved/internships/",
+        "title": "Grow with The Pink Stairs",
+        "subtitle": "Bring your skills. Build new ones.",
+        "intro": "Explore seasonal opportunities in editorial, design, and software. Work on projects supporting The Pink Stairs mission while gaining practical experience, mentorship, and connections.",
+        "roles": [
+          {
+            "title": "Editorial",
+            "summary": "Review submissions, research and proofread work, and help shape magazine content.",
+            "source": "https://thepinkstairs.wixsite.com/mysite/general-7",
+            "form": "https://docs.google.com/forms/d/e/1FAIpQLSfRX0D9nUZ-54PAIXljhwurEuFJQ4Jd_CQpV25myOJJzhk_GA/viewform?usp=sf_link",
+            "source_dates": "Application deadline November 23, 2024; internship December 1–January 24."
+          },
+          {
+            "title": "Design",
+            "summary": "Create magazine layouts and social graphics while collaborating on visual direction.",
+            "source": "https://thepinkstairs.wixsite.com/mysite/copy-of-editorial-internships",
+            "form": "https://docs.google.com/forms/d/e/1FAIpQLSfRX0D9nUZ-54PAIXljhwurEuFJQ4Jd_CQpV25myOJJzhk_GA/viewform?usp=sf_link",
+            "source_dates": "Application deadline November 23, 2024; internship December 1–January 24."
+          },
+          {
+            "title": "Software",
+            "summary": "Build and maintain digital platforms, improve workflows, and contribute to testing and troubleshooting.",
+            "source": "https://thepinkstairs.wixsite.com/mysite/copy-of-design-internships",
+            "form": "https://docs.google.com/forms/d/e/1FAIpQLSdyjURRGj95ewRJwOYtPPOXoDwtzH1xVPuox6v5L4rkVjjMKg/viewform?usp=sf_link",
+            "source_dates": "Application deadline February 13, 2025; internship March 3–April 25, 2025."
+          }
+        ],
+        "sections": [
+          {
+            "title": "What you’ll gain",
+            "items": [
+              "Hands-on project experience and portfolio work.",
+              "Mentorship and collaboration with a supportive team.",
+              "Connections with others interested in leadership and advocacy."
+            ]
+          },
+          {
+            "title": "Find your next opportunity",
+            "paragraph": "Internships run seasonally. Contact us for the next intake and current application details."
+          }
+        ],
+        "actions": [
+          {
+            "label": "Ask about the next intake",
+            "url": "mailto:thepinkstairs@gmail.com?subject=Internship%20opportunities",
+            "type": "email"
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/contact-6"
+        ],
+        "editor_notes": [
+          "Do not label applications open or reuse past deadlines as upcoming. Existing forms are preserved in roles for reference, but contact is the honest current CTA until availability is confirmed."
+        ]
+      },
+      {
+        "id": "chapters",
+        "suggested_path": "/get-involved/chapters/",
+        "title": "Bring The Pink Stairs to your community",
+        "subtitle": "Start local. Make room for more.",
+        "intro": "Start a chapter to create events and run local programs in your community. Chapter founders receive resources, leadership training, and connections to support their work.",
+        "sections": [
+          {
+            "title": "Build a local community",
+            "paragraph": "Bring people together around projects and opportunities that empower young women. Develop your leadership skills while helping The Pink Stairs mission reach a new place."
+          },
+          {
+            "title": "Take the first step",
+            "items": [
+              "Read the existing chapter handbook.",
+              "Think about the needs and interests of your community.",
+              "Get in touch with The Pink Stairs about starting a chapter."
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "label": "Read the chapter handbook",
+            "url": "https://drive.google.com/file/d/1HRnFMzORuKCuDP8TraKZKiH9YCTLq2Zy/view?usp=sharing",
+            "type": "external_document",
+            "verification": "Exact Start a Chapter Read More link; crawler returned cache miss."
+          },
+          {
+            "label": "Talk to us about a chapter",
+            "url": "mailto:thepinkstairs@gmail.com?subject=Starting%20a%20Pink%20Stairs%20chapter",
+            "type": "email"
+          }
+        ],
+        "sources": [
+          "https://thepinkstairs.wixsite.com/mysite/get-involved"
+        ]
+      }
+    ]
+  },
+  "body_assets": {
+    "sunny-web.jpg": {
+      "name": "Sunny Wu",
+      "role": "Founder & Chair (team message); CEO on homepage",
+      "source": "https://static.wixstatic.com/media/c9f27b_3cf5953afc2640488b30141b8cbe341d~mv2.jpg",
+      "page": "https://thepinkstairs.wixsite.com/mysite/team-3"
+    },
+    "hasini-web.jpg": {
+      "name": "Hasini Karumanchi",
+      "role": "Managing Director",
+      "source": "https://static.wixstatic.com/media/c9f27b_d17831de5c904906a51192c44fa7eb25~mv2.jpg",
+      "page": "https://thepinkstairs.wixsite.com/mysite/team-3"
+    },
+    "mahi-web.jpg": {
+      "name": "Mahi Kotecha",
+      "role": "Managing Director",
+      "source": "https://static.wixstatic.com/media/c9f27b_3c0bccafbd8e4cbba26633d46ccef703~mv2.jpg",
+      "page": "https://thepinkstairs.wixsite.com/mysite/team-3"
+    },
+    "letters-1-web.jpg": {
+      "alt": "A letter and envelope beside a yellow flower",
+      "source": "https://static.wixstatic.com/media/c9f27b_df3aa0e1670b4bb99ec364eac90a8454~mv2.jpg",
+      "page": "https://thepinkstairs.wixsite.com/mysite/general-6"
+    },
+    "cherry-venus-cover-web.jpg": {
+      "alt": "Cherry Venus Issue 1 cover, March 2025",
+      "source": "https://cdnc.heyzine.com/files/uploaded/2c87dc111ba472ffec7d918843a04e806fbe516e.pdf",
+      "page": 1
+    },
+    "cherry-venus-spread-web.jpg": {
+      "alt": "Cherry Venus Issue 1 interior spread, pages 36–37",
+      "source": "https://cdnc.heyzine.com/files/uploaded/2c87dc111ba472ffec7d918843a04e806fbe516e.pdf",
+      "pages": [
+        36,
+        37
+      ]
+    }
+  },
+  "owner_metric_update": {
+    "date": "2026-10-25",
+    "volunteers": 300,
+    "countries": 26,
+    "source": "Direct owner instruction in this conversation."
+  }
+}

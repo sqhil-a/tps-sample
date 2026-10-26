@@ -1,0 +1,9 @@
+{
+  "name": "the-pink-stairs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node preview.mjs",
+    "check": "node scripts/check-site.mjs"
+  }
+}

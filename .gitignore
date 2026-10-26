@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.sites-runtime/
+.env*
+*.log
+work/
+*.tar.gz
+*.zip
