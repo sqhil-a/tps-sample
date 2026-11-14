@@ -62,13 +62,6 @@
     register('.program-selectors > button', 'selector', 60, 4);
     // Inactive tab panels are deliberately excluded: tab changes own their transitions.
     register('.program-features', 'feature');
-    root.querySelectorAll('.join-path').forEach(path => {
-      [...path.children].forEach((element, index) => {
-        element.dataset.motion = index === 0 ? 'heading' : 'rise';
-        element.style.setProperty('--motion-delay', `${index * 65}ms`);
-        targets.add(element);
-      });
-    });
     register('.rv-footer .rv-brand, .rv-footer > div > a', 'fade', 65, 3);
     register('.back-link', 'fade');
     register('.detail-hero h1', 'heading');

@@ -28,7 +28,6 @@
  .motion-ready .motion-complete,.motion-ready .motion-complete .metric-track{transition:none!important}
  /* The hero exit changes once at a viewport threshold, instead of every frame. */
  .motion-ready .rv-masthead{transition:opacity .35s ease,transform .45s var(--rv-ease)}
- .motion-ready .hero-glow{transition:opacity .45s ease}
  .motion-ready .hero-is-past .rv-masthead{opacity:.15;transform:translateY(-16px)}
  .motion-ready .hero-is-past .hero-glow{opacity:.3}
 }

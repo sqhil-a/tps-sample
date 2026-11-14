@@ -114,18 +114,14 @@
     explorer.classList.add('is-enhanced');
   }
 
-  if ('IntersectionObserver' in window) {
-    const sections = ['rv-intro', 'rv-impact', 'rv-programs', 'rv-join'].map(id => document.getElementById(id)).filter(Boolean);
-    const active = new Map();
-    const navObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => active.set(entry.target.id, entry.isIntersecting));
-      const current = sections.filter(section => active.get(section.id)).at(-1)?.id;
-      nav.querySelectorAll('a').forEach(link => {
-        if (link.getAttribute('href') === '#' + current) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
-    }, { rootMargin: '-100px 0px -55% 0px', threshold: 0 });
-    sections.forEach(section => navObserver.observe(section));
-
-  }
+  const contactForm = root.querySelector('[data-email-compose]');
+  contactForm?.addEventListener('submit', event => {
+    event.preventDefault();
+    const fields = new FormData(contactForm);
+    const subject = encodeURIComponent('Website enquiry');
+    const body = encodeURIComponent(
+      `Name: ${fields.get('name')}\nEmail: ${fields.get('email')}\n\n${fields.get('message')}`
+    );
+    window.location.href = `${contactForm.getAttribute('action')}?subject=${subject}&body=${body}`;
+  });
 })();

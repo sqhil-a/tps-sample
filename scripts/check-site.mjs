@@ -46,12 +46,17 @@ for (const cssFile of ['fonts.css','site.css','motion.css']) {
   }
 }
 const home = await readFile(resolve(dist,'index.html'),'utf8');
-const programSection = home.split('data-program-explorer')[1]?.split('</section>')[0] || '';
-if (!programSection) errors.push('Program explorer is missing');
-if (programSection.includes('<img')) errors.push('Program panels must not contain photos');
-if ((programSection.match(/data-program="/g)||[]).length !== 4 || (programSection.match(/class="program-feature"/g)||[]).length !== 4) errors.push('Program explorer needs four selectors and four corresponding features');
+const programs = await readFile(resolve(dist,'programs/index.html'),'utf8');
+const about = await readFile(resolve(dist,'about/index.html'),'utf8');
+if (!about.includes('id="rv-impact"') || home.includes('id="rv-impact"')) errors.push('Impact metrics must be on About us');
+for (const [label, page] of [['Homepage', home], ['Programs page', programs]]) {
+  const programSection = page.split('data-program-explorer')[1]?.split('</section>')[0] || '';
+  if (!programSection) errors.push(`${label}: program explorer is missing`);
+  if (programSection.includes('<img')) errors.push('Program panels must not contain photos');
+  if ((programSection.match(/data-program="/g)||[]).length !== 4 || (programSection.match(/class="program-feature"/g)||[]).length !== 4) errors.push(`${label}: program explorer needs four selectors and four corresponding features`);
+}
 if ((home.match(/src="\/assets\/partners\//g)||[]).length !== 18) errors.push('All 18 original partner logos must be present');
-if (!(home.indexOf('id="rv-impact"') < home.indexOf('id="partners-title"') && home.indexOf('id="partners-title"') < home.indexOf('id="rv-programs"'))) errors.push('Partners section order is incorrect');
+if (!(home.indexOf('id="partners-title"') < home.indexOf('id="rv-programs"'))) errors.push('Partners section order is incorrect');
 const { spawnSync } = await import('node:child_process');
 for (const script of ['site.js','motion.js']) {
   const syntax = spawnSync(process.execPath,['--check',resolve(dist,script)],{encoding:'utf8'});
