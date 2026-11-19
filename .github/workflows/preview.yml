@@ -1,0 +1,37 @@
+name: Publish preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare preview paths
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import re
+          for file in Path('dist').rglob('*.html'):
+              source = file.read_text()
+              source = re.sub(r'(href|src)="/(?!/)', r'\1="/tps-sample/', source)
+              source = source.replace('<head>', '<head><meta name="robots" content="noindex,nofollow">', 1)
+              file.write_text(source)
+          PYTHON
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: deployment
